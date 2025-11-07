@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "ai": "^4.3.16",
+    "ai": "^5.0.52",
     "jazz-react": "latest",
     "jazz-tools": "latest",
     "next": "15.3.2",
